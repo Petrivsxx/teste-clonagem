@@ -1,0 +1,1 @@
+var e=[{domain:`www.anerak.app`,slug:`hc`},{domain:`www.anerak.site`,slug:`bryan`}];function t(t){let n=t.toLowerCase().replace(/^www\./,``);return e.find(e=>e.domain.replace(/^www\./,``)===n)?.slug??``}export{t as n,e as t};

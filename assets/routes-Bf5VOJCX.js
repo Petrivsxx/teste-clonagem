@@ -1,0 +1,1 @@
+import{n as e}from"./createLucideIcon-DxezZrQ2.js";import{t}from"./Index-BK-hRag4.js";var n=e(),r=()=>(0,n.jsx)(t,{});export{r as component};

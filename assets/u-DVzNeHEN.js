@@ -1,0 +1,1 @@
+import{n as e}from"./createLucideIcon-DxezZrQ2.js";import{t}from"./AffiliateRedirect-DXxloYGn.js";var n=e(),r=()=>(0,n.jsx)(t,{slug:`u`});export{r as component};

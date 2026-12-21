@@ -1,0 +1,1 @@
+function e(e){return`https://www.siteeia.com.br/${encodeURIComponent(e.trim().toLowerCase())}`}export{e as t};

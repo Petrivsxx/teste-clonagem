@@ -1,0 +1,1 @@
+import{n as e}from"./createLucideIcon-DxezZrQ2.js";var t=`assets/site-ia-logo-tNEtjdPH.webp`,n=e(),r=({size:e=36,className:r})=>(0,n.jsx)(`img`,{src:t,width:Math.round(1553/458*e),height:e,style:{width:Math.round(1553/458*e),height:e},className:`block shrink-0 rounded-[4px] object-contain ${r??``}`,alt:`Site IA`});export{r as t};

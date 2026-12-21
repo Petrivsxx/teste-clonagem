@@ -1,0 +1,1 @@
+function e(e){let t=document.getElementById(`pricing`);if(!t)return!1;let n=e??(window.matchMedia(`(prefers-reduced-motion: reduce)`).matches?`instant`:`smooth`);return window.scrollTo({top:Math.max(0,window.scrollY+t.getBoundingClientRect().top-112),behavior:n}),!0}function t(t){e()||t(`/#pricing`)}export{e as n,t};

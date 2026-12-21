@@ -1,0 +1,1 @@
+import{n as e}from"./createLucideIcon-DxezZrQ2.js";import{n as t,t as n}from"./Index-BK-hRag4.js";import{H as r}from"./index-NDcy6SU_.js";var i=e();function a({slug:e}){let{slug:a}=r();return(0,i.jsx)(n,{affiliateSlug:t(e||a)})}export{a as t};
